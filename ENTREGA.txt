@@ -1,5 +1,5 @@
-URL del repositorio GitHub:
-https://github.com/USUARIO/NOMBRE-REPOSITORIO
+﻿URL del repositorio GitHub:
+https://github.com/YamatoOmega/farmacia-crud-mongodb
 
 Rama utilizada:
 main
