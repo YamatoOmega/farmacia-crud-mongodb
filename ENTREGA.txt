@@ -1,0 +1,5 @@
+URL del repositorio GitHub:
+https://github.com/USUARIO/NOMBRE-REPOSITORIO
+
+Rama utilizada:
+main
